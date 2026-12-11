@@ -1,0 +1,29 @@
+# 二进制与内核模块
+src/bin/
+src/etc/netfilter/
+
+# Geolocation 数据（体积大，由 mihomo 自动更新）
+src/etc/mihomo/GeoSite.dat
+src/etc/mihomo/geoip.metadb
+src/etc/mihomo/*.dat
+src/etc/mihomo/*.mmdb
+src/etc/mihomo/*.metadb
+
+# 面板前端
+src/etc/mihomo/webroot/
+
+# 订阅缓存
+src/etc/mihomo/proxies/
+
+# 运行时产物
+src/log/
+src/etc/mihomo/cache.db
+*.log
+
+# 打包产物
+*.zip
+!ProxyBox-v*.zip
+
+# 系统文件
+.DS_Store
+Thumbs.db
