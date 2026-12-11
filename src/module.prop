@@ -1,0 +1,6 @@
+id=ProxyBox
+name=ProxyBox
+version=v4.0-eta
+versionCode=41
+author=TanakaLun && 夜间看星辰
+description=一个整合atp脚本的透明代理模块。已清除订阅链接与私有节点，请自行填入订阅地址。
